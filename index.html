@@ -1,0 +1,475 @@
+<!--
+Jose Ricardo Bonilla Rubio
+Tarea:Crear sitio completo con HTML y CSS
+-->
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JuegaYa - Inicio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { padding-top: 70px; }
+    .hero { height: 60vh; min-height: 360px; background: linear-gradient(135deg,#6f42c1,#0d6efd); color: white; display:flex; align-items:center; }
+    .card-game { cursor: pointer; }
+    footer { background:#222; color:#ddd; padding:2rem 0; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">JuegaYa</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Sobre Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="games.html">Juegos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <header class="hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-7">
+          <h1 class="display-5">Bienvenido a JuegaYa</h1>
+          <p class="lead">Una colección gratuita de juegos para pasar el rato. Explora, prueba y diviértete.</p>
+          <p>
+            <a href="games.html" class="btn btn-light btn-lg me-2">Ver juegos</a>
+            <a href="about.html" class="btn btn-outline-light btn-lg">Quiénes somos</a>
+          </p>
+        </div>
+        <div class="col-md-5 d-none d-md-block text-end">
+          <img src="https://via.placeholder.com/350x220?text=Juegos" alt="juegos" class="img-fluid rounded shadow">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-5">
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Multijugador</h5>
+            <p class="card-text">Juega con amigos en partidas rápidas y tablas de clasificación.</p>
+            <span class="badge bg-primary">Popular</span>
+          </div>
+          <div class="card-footer">
+            <a href="games.html" class="btn btn-sm btn-primary">Probar ahora</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/600x200?text=Nuevos" class="card-img-top" alt="nuevos">
+          <div class="card-body">
+            <h5 class="card-title">Novedades</h5>
+            <p class="card-text">Añadimos juegos cada semana. Mantente al tanto.</p>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Desafíos diarios</li>
+              <li class="list-group-item">Eventos mensuales</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 text-center">
+          <div class="card-body d-flex flex-column justify-content-center">
+            <h5 class="card-title">Comunidad</h5>
+            <p class="card-text">Únete a nuestros foros y comparte puntajes.</p>
+            <div>
+              <button class="btn btn-outline-secondary me-2">Foro</button>
+              <button class="btn btn-outline-secondary">Discord</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <section class="my-5">
+      <h2>Juegos destacados</h2>
+      <div id="featuredCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+          <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner rounded shadow-sm">
+          <div class="carousel-item active">
+            <img src="https://via.placeholder.com/1200x400?text=Juego+1" class="d-block w-100" alt="juego1">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Batalla de naves</h5>
+              <p>Combates rápidos y adictivos.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://via.placeholder.com/1200x400?text=Juego+2" class="d-block w-100" alt="juego2">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Puzles mentales</h5>
+              <p>Reta tu cerebro con niveles únicos.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://via.placeholder.com/1200x400?text=Juego+3" class="d-block w-100" alt="juego3">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Carreras locas</h5>
+              <p>Velocidad, power-ups y diversión.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer>
+    <div class="container text-center">
+      <p class="mb-1">&copy; 2025 JuegaYa</p>
+      <p class="small">Hecho con Bootstrap • <a href="contact.html">Contáctanos</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre Nosotros - JuegaYa</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>body{padding-top:70px} footer{background:#f8f9fa;padding:2rem 0}</style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">JuegaYa</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navAbout">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navAbout">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">Sobre Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="games.html">Juegos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h1>Sobre JuegaYa</h1>
+    <p class="lead">Somos un equipo apasionado por los juegos casuales, nuestro objetivo es crear experiencias accesibles y divertidas.</p>
+
+
+    <div class="accordion" id="faq">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="qOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">¿Es gratis?</button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faq">
+          <div class="accordion-body">Sí, la mayoría de los juegos son gratuitos con anuncios opcionales.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="qTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">¿Puedo subir mi juego?</button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faq">
+          <div class="accordion-body">Actualmente aceptamos propuestas. Contáctanos con una demo.</div>
+        </div>
+      </div>
+    </div>
+
+
+    <section class="my-5">
+      <h2>Equipo</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://via.placeholder.com/400x250?text=Dev" class="card-img-top" alt="dev">
+            <div class="card-body">
+              <h5 class="card-title">María López</h5>
+              <p class="card-text">Diseñadora y product owner.</p>
+              <a href="#" class="btn btn-outline-primary btn-sm">Ver perfil</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://via.placeholder.com/400x250?text=Dev" class="card-img-top" alt="dev">
+            <div class="card-body">
+              <h5 class="card-title">Carlos Pérez</h5>
+              <p class="card-text">Programador front-end.</p>
+              <a href="#" class="btn btn-outline-primary btn-sm">Ver perfil</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://via.placeholder.com/400x250?text=Dev" class="card-img-top" alt="dev">
+            <div class="card-body">
+              <h5 class="card-title">Luisa García</h5>
+              <p class="card-text">Community manager.</p>
+              <a href="#" class="btn btn-outline-primary btn-sm">Ver perfil</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-0">© 2025 JuegaYa</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juegos - JuegaYa</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>body{padding-top:70px}.game-thumb{height:150px;object-fit:cover}</style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">JuegaYa</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navGames">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navGames">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Sobre Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link active" href="games.html">Juegos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h1>Juegos</h1>
+      <div>
+        <div class="input-group">
+          <input type="text" class="form-control" placeholder="Buscar juegos...">
+          <button class="btn btn-outline-secondary">Buscar</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+
+      <div class="col">
+        <div class="card h-100 card-game" data-bs-toggle="modal" data-bs-target="#modalGame1">
+          <img src="https://via.placeholder.com/600x300?text=Batalla" class="card-img-top game-thumb" alt="batalla">
+          <div class="card-body">
+            <h5 class="card-title">Batalla de naves <span class="badge bg-success">Multijugador</span></h5>
+            <p class="card-text">Dispara, esquiva y sube en la clasificación.</p>
+          </div>
+          <div class="card-footer d-flex justify-content-between">
+            <small class="text-muted">5 niveles</small>
+            <button class="btn btn-sm btn-primary">Jugar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/600x300?text=Puzles" class="card-img-top game-thumb" alt="puzles">
+          <div class="card-body">
+            <h5 class="card-title">Puzles mentales <span class="badge bg-warning text-dark">Puzzle</span></h5>
+            <p class="card-text">Resuelve rompecabezas en tiempo limitado.</p>
+          </div>
+          <div class="card-footer d-flex justify-content-between">
+            <small class="text-muted">Modo solitario</small>
+            <button class="btn btn-sm btn-outline-primary">Jugar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="https://via.placeholder.com/600x300?text=Carreras" class="card-img-top game-thumb" alt="carreras">
+          <div class="card-body">
+            <h5 class="card-title">Carreras locas <span class="badge bg-danger">Arcade</span></h5>
+            <p class="card-text">Carreras rápidas con power-ups.</p>
+          </div>
+          <div class="card-footer d-flex justify-content-between">
+            <small class="text-muted">2-4 jugadores</small>
+            <button class="btn btn-sm btn-outline-primary">Jugar</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <section class="mt-5">
+      <h2>Top jugadores</h2>
+      <div class="table-responsive">
+        <table class="table table-striped">
+          <thead>
+            <tr><th>#</th><th>Jugador</th><th>Puntos</th><th>Juego</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Ana</td><td>14980</td><td>Batalla de naves</td></tr>
+            <tr><td>2</td><td>Diego</td><td>13842</td><td>Puzles mentales</td></tr>
+            <tr><td>3</td><td>Lucía</td><td>12999</td><td>Carreras locas</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <nav aria-label="Page navigation">
+        <ul class="pagination">
+          <li class="page-item disabled"><a class="page-link">Anterior</a></li>
+          <li class="page-item active"><a class="page-link">1</a></li>
+          <li class="page-item"><a class="page-link">2</a></li>
+          <li class="page-item"><a class="page-link">Siguiente</a></li>
+        </ul>
+      </nav>
+    </section>
+
+  </main>
+
+  <div class="modal fade" id="modalGame1" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Batalla de naves</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Descripción detallada del juego, controles y objetos coleccionables.</p>
+          <div class="ratio ratio-16x9">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="video"></iframe>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary">Jugar ahora</button>
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto - JuegaYa</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>body{padding-top:70px} footer{background:#111;color:#ddd;padding:2rem 0}</style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">JuegaYa</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContact">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navContact">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Sobre Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="games.html">Juegos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h1>Contacto</h1>
+    <p>Si tienes dudas o quieres colaborar, escríbenos.</p>
+
+    <div class="row">
+      <div class="col-md-6">
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Nombre</label>
+            <input type="text" class="form-control" id="name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Mensaje</label>
+            <textarea class="form-control" id="message" rows="5" required></textarea>
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="subscribe">
+            <label class="form-check-label" for="subscribe">Quiero recibir novedades</label>
+          </div>
+          <button class="btn btn-primary">Enviar</button>
+        </form>
+      </div>
+      <div class="col-md-6">
+        <h5>Oficina</h5>
+        <p>Calle Falsa 123, Ciudad, País</p>
+
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Atención al cliente</h5>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Email: soporte@juegaya.example</li>
+              <li class="list-group-item">Tel: +52 55 1234 5678</li>
+              <li class="list-group-item">Horario: Lun-Vie 9:00 - 18:00</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container text-center">
+      <p class="mb-0">© 2025 JuegaYa • Redes sociales</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
